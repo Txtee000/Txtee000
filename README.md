@@ -19,8 +19,7 @@
 
 
 ### 💾Backend
-![My Skills](https://skillicons.dev/icons?i=nodejs,firebase,mongodb,mysql&theme=light)
-
+![My Skills](https://skillicons.dev/icons?i=nodejs,firebase,mongodb,mysql,prisma&theme=light)
 
 
 ### ✏️Design
